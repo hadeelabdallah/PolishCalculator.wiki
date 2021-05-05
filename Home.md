@@ -20,3 +20,14 @@ Polish Calculator example: 3 4 + result should be 7
 3. Liskov substitution: if we have two classes A and B, A is a subtype of B then Objects of type B maybe replaced with objects of type A.
 4.Interface segregation: prefer smaller interfaces to larger ones.
 5. Dependency Inversion: High level class should depend on the abstractions of low level classes instead of the classes themselves.
+
+## Test Principles (FIRST)
+1. Fast
+2. Independent
+3. Repeatable (runs the same on all environments)
+4. Self-Validating
+5. Timely (before developing the code)
+
+## TDD Anti-Patterns
+1. Singleton
+2.
