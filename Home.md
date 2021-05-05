@@ -22,12 +22,20 @@ Polish Calculator example: 3 4 + result should be 7
 5. Dependency Inversion: High level class should depend on the abstractions of low level classes instead of the classes themselves.
 
 ## Test Principles (FIRST)
-1. Fast
-2. Independent
-3. Repeatable (runs the same on all environments)
-4. Self-Validating
-5. Timely (before developing the code)
+1. Fast.
+2. Independent.
+3. Repeatable (runs the same on all environments).
+4. Self-Validating.
+5. Timely (before developing the code).
 
 ## TDD Anti-Patterns
-1. Singleton
-2.
+1. Singleton.
+2. Create the world: too much dependencies to run a test or testing too much together.
+3. Completely mocked.
+4. Exceptional test.
+5. Usually passes.
+6. One big test.
+7. Slow tests.
+8. Second class test: tests are as important as the code.
+
+
